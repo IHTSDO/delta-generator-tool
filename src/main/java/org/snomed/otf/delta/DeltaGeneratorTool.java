@@ -41,7 +41,9 @@ public class DeltaGeneratorTool
 		DeltaGeneratorTool app = new DeltaGeneratorTool();
 		info("");
 		info("");
-		info("SNOMED International RF2 Delta Generator Tool mk ii");
+		//The version comes from the jar's manifest, so isn't known when run from an IDE
+		String version = DeltaGeneratorTool.class.getPackage().getImplementationVersion();
+		info("SNOMED International RF2 Delta Generator Tool" + (version == null ? "" : " v" + version));
 		info("========================================================");
 		info("");
 		

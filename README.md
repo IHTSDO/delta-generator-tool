@@ -1,11 +1,11 @@
-# RF2 Delta Generator Tool 3.1
+# RF2 Delta Generator Tool 4.0
 
 Command line Java tool to calculate the delta from two archives containing SNOMED Full files.
 
 This tool works by scanning through the previous archive and then processing the new archive and outputting any rows that were not present in the previous archive (unless --latest-state is in effect)
 
 ### Pre-requisites
-* Java 17 Runtime or SDK (or higher)
+* Java 25 Runtime or SDK (or higher). On Java 17 or 21, use [version 3.1](https://github.com/IHTSDO/delta-generator-tool/releases), which works the same way
 * The DeltaGeneratorTool.jar file, downloaded from this GitHub project https://github.com/IHTSDO/delta-generator-tool/releases
 * Two or more SNOMED CT release archives (.zip) that contains Full files.
 
@@ -44,5 +44,7 @@ To load a new version of a code system into Snowstorm either use the `--latest-s
 - [Edition Effective Time LeapFrogging](docs/EditionET_LeapFrogging.md)
 
 ## What's New
+
+Version 4.0 : requires Java 25. There is no change in functionality, so users on Java 17 or 21 can keep using version 3.1
 
 Version 3.1 : fixes mishandling of the Alternate Identifier file when processing the LOINC Ontology Extension
